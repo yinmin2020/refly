@@ -1,0 +1,70 @@
+# Versioning and metadata
+.git
+.gitignore
+.dockerignore
+.github
+.vscode
+
+*.log
+*.chunks.jsonl
+
+# Build dependencies
+node_modules
+coverage
+dist
+build
+
+# Environment (contains sensitive data)
+.env
+.env.*
+
+# Files not required for production
+.editorconfig
+Dockerfile
+README.md
+.eslintrc.js
+nodemon.json
+
+# Large files and directories
+*.zip
+*.rar
+*.7z
+*.dmg
+*.iso
+*.img
+*.deb
+*.rpm
+# Keep pandoc installation package
+!pandoc-3.6.3-linux-amd64.tar.gz
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# IDE files
+.idea
+*.iml
+.project
+.classpath
+.settings
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+*.test.js
+*.spec.js
+__tests__
+tests
+
+# Documentation
+docs
+*.md
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!turbo.json

@@ -1,0 +1,14 @@
+{
+  "watch": [
+    "src/modules",
+    "src/server",
+    "../../packages/openapi-schema",
+    "../../packages/common-types",
+    "../../packages/skill-template",
+    "../../packages/utils"
+  ],
+  "delay": "1000",
+  "ext": "ts",
+  "ignore": ["src/**/*.spec.ts"],
+  "exec": "pnpm build && node dist/main.js"
+}
